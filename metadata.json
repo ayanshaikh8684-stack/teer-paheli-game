@@ -1,0 +1,6 @@
+{
+  "name": "तीर पहेली — Arrow Escape",
+  "description": "एक रंगीन और मज़ेदार तीर पहेली गेम। सही तीर चुनें, उन्हें बोर्ड से बाहर निकालें और सभी स्तर पार करें।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
